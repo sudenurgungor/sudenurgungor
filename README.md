@@ -2,8 +2,8 @@
 
 <p align="center">
 🎓 Software Engineering Graduate <br>
-💻 Backend & Python Developer <br>
-🛡️ Cybersecurity Enthusiast <br>
+🐍 Python • Linux • Networking <br>
+🛡️ Cybersecurity Fundamentals <br>
 📍 Ankara, Türkiye
 </p>
 
@@ -15,10 +15,57 @@
 
 ---
 
+## 👩‍💻 About Me
+
+- 🎓 Software Engineering graduate based in Ankara, Türkiye
+- 🐍 Interested in software development with Python
+- 🛡️ Interested in cybersecurity, networking and Linux systems
+- 🌱 Currently improving my Python, SQL, Git and backend development skills
+- 💼 Open to entry-level Software Engineer, Junior Developer and cybersecurity-focused opportunities
+
+---
+
+## 🚀 Technologies & Tools
+
+<p>
+<img src="https://img.shields.io/badge/Python-blue?logo=python">
+<img src="https://img.shields.io/badge/Linux-orange?logo=linux">
+<img src="https://img.shields.io/badge/PostgreSQL-blue?logo=postgresql">
+<img src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql">
+<img src="https://img.shields.io/badge/Flask-black?logo=flask">
+<img src="https://img.shields.io/badge/Git-black?logo=git">
+<img src="https://img.shields.io/badge/GitHub-black?logo=github">
+<img src="https://img.shields.io/badge/HTML5-orange?logo=html5">
+<img src="https://img.shields.io/badge/CSS3-blue?logo=css3">
+</p>
+
+---
+
+## 🛡️ Featured Project
+
+### CyberPulse — Real-Time IDS/IPS
+
+Graduation project focused on real-time network traffic analysis and attack detection.
+
+- 🔍 Real-time network traffic analysis with Python and Scapy
+- 🛡️ Detection rules for SQL Injection, XSS and Port Scan scenarios
+- 📊 Flask-based monitoring dashboard
+- 🗄️ PostgreSQL database for attack records
+- 🚫 IP blocking mechanism using iptables
+- 🐧 Developed and tested in a Linux environment
+
+**Technologies:** Python • Scapy • Flask • PostgreSQL • Linux • iptables
+
+🔗 **Repository:**  
+https://github.com/sudenurgungor/CyberPulse
+
+---
+
 ## 🌐 Portfolio
 
-🔗 **Live Website**
+My personal portfolio showcasing my software engineering projects, technical skills and learning journey.
 
+🔗 **Live Website:**  
 https://sudenurgungor.github.io/portfolio/
 
 ### Preview
@@ -27,63 +74,13 @@ https://sudenurgungor.github.io/portfolio/
 
 ---
 
-## 👩‍💻 About Me
-
-- 🎓 Software Engineering Graduate
-- 🐍 Interested in Backend Development with Python
-- 🛡️ Passionate about Cybersecurity & Network Security
-- 🌱 Currently improving my Python, Cybersecurity and Web Development skills
-- 💼 Open to Junior Software Engineer and Internship opportunities
-
----
-
-## 🚀 Technologies & Tools
-
-<p>
-<img src="https://img.shields.io/badge/Python-blue?logo=python">
-<img src="https://img.shields.io/badge/Flask-black?logo=flask">
-<img src="https://img.shields.io/badge/PostgreSQL-blue?logo=postgresql">
-<img src="https://img.shields.io/badge/Linux-orange?logo=linux">
-<img src="https://img.shields.io/badge/Git-black?logo=git">
-<img src="https://img.shields.io/badge/GitHub-black?logo=github">
-<img src="https://img.shields.io/badge/HTML5-orange?logo=html5">
-<img src="https://img.shields.io/badge/CSS3-blue?logo=css3">
-<img src="https://img.shields.io/badge/JavaScript-yellow?logo=javascript">
-</p>
-
----
-
-## 🛡️ Featured Project
-
-### CyberPulse — Real-Time IDS/IPS System
-
-A lightweight Intrusion Detection and Prevention System developed for small-scale networks.
-
-### Features
-
-- Real-time network traffic monitoring
-- SQL Injection detection
-- Cross-Site Scripting (XSS) detection
-- Port Scan detection
-- Automatic malicious IP blocking
-- Flask-based monitoring dashboard
-- PostgreSQL database integration
-
-🔗 Repository
-
-https://github.com/sudenurgungor/CyberPulse
-
----
-
 ## 📫 Contact
 
-📍 Ankara, Türkiye
+💼 **LinkedIn**  
+https://www.linkedin.com/in/sudengungor
 
-💼 LinkedIn  
-https://www.linkedin.com/in/sude-güngör-02212437b
-
-🐙 GitHub  
+🐙 **GitHub**  
 https://github.com/sudenurgungor
 
-🌐 Portfolio  
+🌐 **Portfolio**  
 https://sudenurgungor.github.io/portfolio/
